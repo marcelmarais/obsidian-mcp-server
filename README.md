@@ -75,3 +75,10 @@ This standalone server has the advantage of direct filesystem access without req
 
 - [Model Context Protocol Documentation](https://modelcontextprotocol.io)
 - [MCP Servers Repository](https://github.com/modelcontextprotocol/servers)
+
+### More tools by me
+
+- **[Timeline](https://timeline.place)** ([Obsidian plugin](https://timeline.place/use-cases/obsidian)): Private iPhone location history synced into your Obsidian daily notes and available to Claude, ChatGPT, and Cursor over MCP.
+- **[Spotify MCP Server](https://github.com/marcelmarais/spotify-mcp-server)**: Control Spotify playback and playlists from your AI agents.
+
+Find more tools and writing on AI engineering at **[Differentiated](https://differentiated.io/tools)**.
